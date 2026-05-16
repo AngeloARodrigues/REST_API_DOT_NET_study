@@ -1,0 +1,38 @@
+@rootURL = http://localhost:5097
+
+GET {{REST_API_STUDY_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
+
+GET {{rootURL}}/api/books
+Accept: application/json
+
+###
+
+GET {{rootURL}}/api/books/6
+Accept: application/json
+
+###
+
+POST {{rootURL}}/api/books
+Content-Type: application/json
+{
+  "id": 6,
+  "title": "The Great Gatsby",
+  "author": "F. Scott Fitzgerald",
+  "yearPublished": 1925
+}
+###
+
+PUT {{rootURL}}/api/books/5
+Content-Type: application/json
+{
+  "id": 5,
+  "title": "Tatsby",
+  "author": "F. Scoald",
+  "yearPublished": 1979
+}
+###
+
+DELETE {{rootURL}}/api/books/4
